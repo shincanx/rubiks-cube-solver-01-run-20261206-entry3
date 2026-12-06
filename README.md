@@ -1,6 +1,8 @@
 # Rubik's Cube Solver — make.fun entry 3
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![make.fun · rubiks-cube-solver-01-run-20261206](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/shincanx/rubiks-cube-solver-01-run-20261206-entry3/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/shincanx/rubiks-cube-solver-01-run-20261206-entry3/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
 
 Entry 3 for the make.fun bounty **[Build the best Rubik's Cube solver, 6 December 2026](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)** ($150, free entry).
 
