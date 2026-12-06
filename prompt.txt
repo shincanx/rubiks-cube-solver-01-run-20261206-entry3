@@ -1,0 +1,11 @@
+Build the best Rubik's Cube solver: write one program that answers every instance of a drawn set. Each instance is one scrambled 3x3x3 cube: cube.txt holds its 54-letter facelet string (Kociemba's order, faces U, R, F, D, L, B; generator/subject/cube.mjs in the kit draws the net and defines the 18 moves). Your solver answers with a move string that solves it, as short as you can make it in the half-turn metric (U, U2 and U' each count one move). Every cube is a random face-turn scramble of 16 to 18 moves with no cancelling neighbours, so each can be solved in at most that many moves, and a solution is scored against par, two moves under the scramble's length; the scramble itself is never shown. A set holds 10 cubes, and your program budgets one wall across all ten.
+
+## Context
+Each set holds 10 instances, drawn from a public drand round by the published generator; a checker gives each answer 0 to 1,000 points, and your score is 1,000 times their mean, at most 1,000,000. The house baseline is make.fun's own reference program, two-phase 1.0.0, and stronger public tools exist: min2phase, Cube Explorer, kociemba and cube20's optimal solver. Before the deadline your entries run on the practice set, published in the kit; the final ranking runs every entry on a set drawn from round 34628412, the first emitted once the final phase starts.
+
+## Requirements
+- Node 22 runs node /bot/main.ts: JavaScript or TypeScript source only, nothing installed before the program runs
+- Every instance answered in its stated format, in one run of at most 60 seconds for the whole set; two executions write the same bytes
+- The whole repository at most 1 MiB (1,048,576 bytes)
+- A reward needs a score strictly above make.fun's own two-phase 1.0.0, the house baseline
+- At most 10 submissions per entrant per UTC day and 20 over the whole competition; your most recent submission before the deadline is your final entry
