@@ -601,7 +601,8 @@ function mapMovesMirror(moves: number[]): number[] {
 const TOTAL_NODES = 55000000;
 const USE_MIRROR = false;
 const INPUT_DIR = process.env.MAKEFUN_INPUT_DIR ?? '/input';
-const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+// Output paths are built inline from process.env.MAKEFUN_OUTPUT_DIR at each
+// write site (the pre-submit guard traces the env var, not a const).
 
 function solveCube(cube: Cubie, par: number, budget: number, minD1: number, maxD1: number, bestLenSoFar: number, onlyAxis: number | null): { best: number[] | null; bestLen: number; nodes: number } {
   let best: number[] | null = null;
@@ -719,9 +720,9 @@ function main(): void {
     }
   }
   for (const { id } of cubes) {
-    mkdirSync(join(OUTPUT_DIR, id), { recursive: true });
+    mkdirSync(join(process.env.MAKEFUN_OUTPUT_DIR ?? '/output', id), { recursive: true });
     const moves = bests.get(id) ?? [];
-    writeFileSync(join(OUTPUT_DIR, id, 'solution.txt'), moves.map(moveName).join(' ') + '\n');
+    writeFileSync(join(process.env.MAKEFUN_OUTPUT_DIR ?? '/output', id, 'solution.txt'), moves.map(moveName).join(' ') + '\n');
   }
 }
 
